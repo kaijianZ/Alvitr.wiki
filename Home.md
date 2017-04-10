@@ -4,7 +4,7 @@ I'd like to write a web crawler in order to get information I want from the pics
 
 existing software: https://github.com/jhyao/pixiv
 
-By using asynchronous I/O, my software should be better than the existing software. 
+By using multi-threading I/O, my program should be better than the existing software. 
 
 Python, RE, database
 
